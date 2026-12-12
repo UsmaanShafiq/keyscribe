@@ -1,7 +1,7 @@
 <p align="center"><img src="images/logo.png" width="110" alt=""></p>
 <h1 align="center">Keyscribe</h1>
 <p align="center">Highlight text in any Windows app, press a key, and it's rewritten in place.<br>Or press a key and just say it.</p>
-<p align="center"><a href="../../releases/latest"><b>Download for Windows</b></a></p>
+<p align="center"><a href="../../releases/latest"><b>Download for Windows</b></a> &nbsp;·&nbsp; <a href="https://usmaaan.com/tools/keyscribe/"><b>See it in action</b></a></p>
 
 [![Watch the Keyscribe video on YouTube, 47 seconds with sound](images/video.jpg)](https://www.youtube.com/watch?v=DfNHFBLLsjM)
 
@@ -67,7 +67,7 @@ Free use has limits, and the services can change them. A ChatGPT or Claude subsc
 
 ## Your privacy
 
-- The text you select and the speech you dictate go to the AI service you chose, and nowhere else. Google says it may use what you send on its free plan to improve its products.
+- The text you select and the speech you dictate go straight to the AI service you chose, not to us. If that one is busy, Keyscribe tries the next one you have a key for. Google says it may use what you send on its free plan to improve its products.
 - Your recording is never saved on your PC.
 - Your keys stay on your PC, in `%LOCALAPPDATA%\Keyscribe\.env`. That file isn't encrypted, so don't share it.
 - There's no account, and Keyscribe collects nothing about you.
