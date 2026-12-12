@@ -1,0 +1,19 @@
+PARTS OF KEYSCRIBE MADE BY OTHERS
+
+Full licence texts are in the "licenses" folder.
+
+pystray             LGPL 3.0   https://github.com/moses-palmer/pystray
+                    Used unchanged. Its source is the folder _internal\pystray,
+                    which you can replace with your own version.
+keyboard            MIT        https://github.com/boppreh/keyboard
+Pillow              MIT-CMU    https://github.com/python-pillow/Pillow
+requests            Apache 2.0 https://github.com/psf/requests
+python-dotenv       BSD        https://github.com/theskumar/python-dotenv
+six                 MIT        https://github.com/benjaminp/six
+certifi             MPL 2.0    https://github.com/certifi/python-certifi
+charset-normalizer  MIT        https://github.com/jawah/charset_normalizer
+idna                BSD        https://github.com/kjd/idna
+urllib3             MIT        https://github.com/urllib3/urllib3
+Python              PSF        https://www.python.org
+PyInstaller start-up program (GPL with an exception for apps built with it)
+                               https://pyinstaller.org

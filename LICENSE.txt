@@ -1,0 +1,40 @@
+KEYSCRIBE LICENCE
+Copyright (c) 2026 UsmaanShafiq. All rights reserved.
+
+1. What you may do
+   You may download Keyscribe and use it for free, at home or at work, on as
+   many of your own computers as you like. You may share the link to the
+   official download page.
+
+2. What you may not do without written permission from the copyright holder
+   a. Sell, rent or charge for Keyscribe, or include it in something you sell.
+   b. Change Keyscribe, or make a new app from it or from parts of it.
+   c. Publish it or a copy of it anywhere else, changed or unchanged.
+   d. Remove or change the name, logo, copyright or this licence, or present
+      Keyscribe as your own work.
+   e. Take it apart to get its source code, except where the law allows this
+      even if a licence forbids it.
+
+3. Ownership
+   Keyscribe is licensed to you, not sold. The app, its code, its drawings,
+   its name and its logo remain the property of the copyright holder.
+
+4. Parts made by others
+   Keyscribe contains open-source parts listed in THIRD-PARTY.txt. Each keeps
+   its own licence, and nothing above limits the rights those licences give
+   you. In particular, you may replace the pystray library with your own
+   version, and take Keyscribe apart as far as needed to fix problems with
+   that replacement, for your own use.
+
+5. AI services
+   Keyscribe sends the text you select, and the speech you dictate, to the AI
+   service whose key you added. That service's terms and prices apply.
+
+6. No warranty
+   Keyscribe is provided "as is", without warranty of any kind. As far as the
+   law allows, the copyright holder is not liable for any loss or damage from
+   using it. Check important text before you send it.
+
+7. End of this licence
+   If you break these terms, your permission to use Keyscribe ends and you
+   must delete your copies.
