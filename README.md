@@ -3,7 +3,9 @@
 <p align="center">Highlight text in any Windows app, press a key, and it's rewritten in place.<br>Or press a key and just say it.</p>
 <p align="center"><a href="../../releases/latest"><b>Download for Windows</b></a></p>
 
-![Keyscribe. Highlight. Press a key. Rewritten.](images/video.jpg)
+[![Watch the Keyscribe video on YouTube, 47 seconds with sound](images/video.jpg)](https://www.youtube.com/watch?v=DfNHFBLLsjM)
+
+<p align="center"><a href="https://www.youtube.com/watch?v=DfNHFBLLsjM">Watch the video (47 seconds)</a></p>
 
 ![The quick keys for highlighted text, and voice typing](images/quick-keys.png)
 
