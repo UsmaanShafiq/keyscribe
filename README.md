@@ -3,7 +3,7 @@
 <p align="center">Highlight text in any Windows app, press a key, and it's rewritten in place.<br>Or press a key and just say it.</p>
 <p align="center"><a href="../../releases/latest"><b>Download for Windows</b></a></p>
 
-[![Watch the Keyscribe video, 49 seconds with sound](images/video.jpg)](images/keyscribe.mp4)
+![Keyscribe. Highlight. Press a key. Rewritten.](images/video.jpg)
 
 ![The quick keys for highlighted text, and voice typing](images/quick-keys.png)
 
@@ -16,7 +16,7 @@
 - **Reply and ask.** Highlight a message someone sent you to draft a reply, or to have it explained.
 - **Your own commands**, such as `/email` or `/bullets`.
 
-It works anywhere you can select and paste text: browsers, WhatsApp, Slack, Word, Outlook and more.
+It works anywhere you can select and paste text: browsers, WhatsApp, Slack, Word, Outlook and more. If there's no text box to type into, the result is copied, and Keyscribe tells you to press `Ctrl+V` where you want it.
 
 ## Get started
 
