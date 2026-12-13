@@ -3,7 +3,7 @@
 <p align="center">Highlight text in any Windows app, press a key, and it's rewritten in place.<br>Or press a key and just say it.</p>
 <p align="center"><a href="../../releases/latest"><b>Download for Windows</b></a> &nbsp;·&nbsp; <a href="https://usmaaan.com/tools/keyscribe/"><b>See it in action</b></a></p>
 
-[![Watch the Keyscribe video on YouTube, 47 seconds with sound](images/video.jpg)](https://www.youtube.com/watch?v=DfNHFBLLsjM)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/DfNHFBLLsjM?si=n5HIZCgTbwZItLHf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <p align="center"><a href="https://www.youtube.com/watch?v=DfNHFBLLsjM">Watch the video (47 seconds)</a></p>
 
